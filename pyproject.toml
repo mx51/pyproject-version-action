@@ -23,7 +23,7 @@ dev = [
     "mypy==2.4.1",
     "pytest==9.2.0",
     "pytest_mock==3.17.0",
-    "ruff==0.17.6",
+    "ruff==0.17.7",
 ]
 
 # The Action runs action.py directly. It is not a package to build or install.
