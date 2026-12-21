@@ -20,10 +20,10 @@ Issues = "https://github.com/mx51/pyproject-version-action/issues"
 [dependency-groups]
 dev = [
     "coverage==7.18.0",
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     "pytest==9.2.0",
     "pytest_mock==3.17.0",
-    "ruff==0.17.7",
+    "ruff==0.17.8",
 ]
 
 # The Action runs action.py directly. It is not a package to build or install.
